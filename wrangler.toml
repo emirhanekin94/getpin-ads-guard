@@ -1,0 +1,16 @@
+name = "getpin-ads-guard"
+main = "src/index.js"
+compatibility_date = "2026-01-01"
+
+# Cloudflare KV olusturduktan sonra asagidaki id'yi kendi KV namespace ID'nizle degistirin:
+# npx wrangler kv namespace create GUARD_KV
+[[kv_namespaces]]
+binding = "GUARD_KV"
+id = "065a3de1cfe444779c137c21dbb692ff"
+
+[vars]
+APP_BRAND = "Getpin Ads Guard"
+AGENCY_NAME = "Getpin Dijital"
+
+[triggers]
+crons = ["*/15 * * * *"]
